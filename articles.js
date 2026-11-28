@@ -1,4 +1,15 @@
 window.CANISVERSE_ARTICLES = [
+{
+  "id": "CV-PRISNOST-MUSI-BEJT-20261128",
+  "title": "„Přísnost musí bejt... aneb jak nám rozhodčí Svoboda připomněl dobrého vojáka Švejka.“",
+  "category": "Judge Intelligence",
+  "topic": "results",
+  "breed": "dachshund",
+  "symbol": "Vánočka · Brno",
+  "publishedAt": "2026-11-28",
+  "summary": "Na brněnské Vánočce dostalo 41 z 97 jezevčíků známku velmi dobrá nebo dobrá. Jak se posuzování Vojtěcha Svobody lišilo od čtyř dalších národních výstav?",
+  "url": "prisnost-musi-bejt.html"
+},
   {
     "id": "CV-KCHJ-ZDENEK-DVORAK-20261125",
     "title": "KCHJ oznámil úmrtí Zdeňka Dvořáka",
