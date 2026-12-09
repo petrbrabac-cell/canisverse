@@ -145,4 +145,197 @@ window.CANISVERSE_ARTICLES = [
   "imageAlt": "Ilustrační obraz jezevčíků předváděných v krytém výstavním kruhu",
   "imageCaption": "AI vytvořená ilustrační fotografie pro CANISVERSE; nejde o snímek z ročníku 2026."
 }
+,
+{
+  "topic": "breeding",
+  "id": "CV-BREEDING-BONITACE-2027",
+  "title": "Bonitace jezevčíků 2027. Co si vzít na první termíny",
+  "summary": "Klubový rozpis začíná v Kroměříži a pokračuje v březnu v Provodovicích. Před cestou připravte rodokmen a výstavní posudek.",
+  "breed": "dachshund",
+  "body": [
+    "Klub chovatelů jezevčíků ČR uvádí výběr do chovu 30. ledna v Kroměříži a 21. března v Provodovicích. V rozpisu jsou i další termíny. Před cestou si znovu otevřete klubovou stránku, kde pořadatel aktualizuje informace o jednotlivých místech.",
+    "Podle zveřejněných pokynů se k bonitaci nevydává samostatná přihláška. Na místě předložíte originál průkazu původu a výstavní posudek. Klub uvádí minimální věk 15 měsíců a poplatek 200 Kč v hotovosti.",
+    "Po bonitaci ještě zkontrolujte ostatní požadavky na chovnost. Klub popisuje další postup a předání dokladů poradci chovu na stránce Uchovnění a chov."
+  ],
+  "sources": [
+    {
+      "label": "KCHJ · rozpis bonitací 2027",
+      "url": "https://kchj2.webnode.cz/bonitace/"
+    },
+    {
+      "label": "KCHJ · uchovnění a chov",
+      "url": "https://kchj2.webnode.cz/uchovneni-a-chov/"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Chovatelství",
+  "symbol": "KCHJ"
+},
+{
+  "topic": "breeding",
+  "id": "CV-BREEDING-VYBER-KRYCIHO-PSA",
+  "title": "Výběr krycího psa začíná u feny a jejího rodokmenu",
+  "summary": "Tři kroky před domluvou krytí. Ověřte chovnost, porovnejte rodokmeny a projděte s poradcem potřebné doklady.",
+  "breed": "dachshund",
+  "body": [
+    "Začněte u feny. Ověřte, že má vyřízenou chovnost v plemenné knize, a sepište, co chcete v příští generaci zachovat a kde hledáte doplnění. Pomůže vám to položit stejné otázky u všech zvažovaných psů.",
+    "U kandidátů si vedle výstavních výsledků projděte rodokmen, dostupné zdravotní doklady, povahu a údaje o dosavadních odchovech, pokud existují. Užitečné je mít rodokmeny vedle sebe a označit společné předky. Tím vznikne podklad pro rozhovor s poradcem chovu.",
+    "Před domluvou termínu ověřte u příslušného poradce, jaké doklady klub vyžaduje a které údaje ještě chybějí. KCHJ na svém webu zveřejňuje postup k uchovnění a kontakty pro jednotlivé rázy."
+  ],
+  "sources": [
+    {
+      "label": "KCHJ · uchovnění a chov",
+      "url": "https://kchj2.webnode.cz/uchovneni-a-chov/"
+    },
+    {
+      "label": "KCHJ · seznam chovných psů",
+      "url": "https://files.kchj.cz/tisk/schp_2026.pdf"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Chovatelství",
+  "symbol": "KCHJ"
+},
+{
+  "topic": "care",
+  "id": "CV-CARE-VITAL-PES-2026",
+  "title": "Veterinární vědci v Brně představili výzkum výživy a mikrobiomu psů",
+  "summary": "První Vital Pes Kongres spojil výzkumníky, veterináře a chovatele. VÚVeL zveřejnil ohlédnutí za odborným programem.",
+  "body": [
+    "První Vital Pes Kongres se konal 4. listopadu 2026 v Brně. Podle Výzkumného ústavu veterinárního lékařství přilákal téměř dvě stovky účastníků. Program se věnoval výživě, střevnímu mikrobiomu a výzkumu probiotik u psů.",
+    "Výzkumnice z VÚVeL představily práci z projektu NaCeBiVet. Ohlédnutí ústavu shrnuje okruhy přednášek i diskusi, která následovala po jejich skončení. Pro zájemce o krmiva a mikrobiom je to vstupní přehled témat, která se dnes ve veterinárním výzkumu řeší."
+  ],
+  "sources": [
+    {
+      "label": "VÚVeL · ohlédnutí za kongresem",
+      "url": "https://www.vri.cz/vital-pes-kongres-2026-veda-vyziva-a-zdravi-psu-prilakaly-temer-200-ucastniku/"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Zdraví, péče a výživa",
+  "breed": "all",
+  "symbol": "Péče"
+},
+{
+  "topic": "care",
+  "id": "CV-CARE-WSAVA-KRMENI",
+  "title": "Co si připravit k rozhovoru s veterinářem o krmení psa",
+  "summary": "Zapište krmivo, denní množství i pamlsky. WSAVA nabízí formulář výživové anamnézy a přehled hodnocení tělesné kondice.",
+  "body": [
+    "Než budete s veterinářem řešit krmení, poznamenejte si přesný název krmiva, množství, počet dávek a vše, co pes dostává navíc. Připočtěte tréninkové odměny, žvýkací pamlsky a doplňky. Fotka obalu pomůže dohledat konkrétní variantu výrobku.",
+    "Světová asociace veterinárních lékařů malých zvířat (WSAVA) zpřístupňuje formulář k zaznamenání dosavadní výživy a názornou škálu tělesné kondice. Tyto podklady dávají vám i veterináři společný výchozí bod pro rozhovor o tom, jak se kondice psa v čase mění."
+  ],
+  "sources": [
+    {
+      "label": "WSAVA · nástroje k výživě a tělesné kondici",
+      "url": "https://wsava.org/Global-Guidelines/Global-Nutrition-Guidelines/"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Zdraví, péče a výživa",
+  "breed": "all",
+  "symbol": "Péče"
+},
+{
+  "topic": "video",
+  "id": "CV-VIDEO-PRAGUE-EXPO-2026",
+  "title": "Prague Expo Dog 2026. Kde najít sobotní a nedělní přenos",
+  "summary": "Pořadatel odkazuje na dva přenosy z letňanské výstavy. U každého dne zveřejnil také katalog psů.",
+  "body": [
+    "Prague Expo Dog na svém webu ponechává odkazy na přenosy ze soboty 5. a neděle 6. prosince 2026. Doprovodné katalogy pomohou dohledat jména psů a výstavní třídy. Katalog i přenos vybírejte podle konkrétního dne.",
+    "Pokud si po zhlédnutí chcete ověřit, jak pes dopadl v plemeni, otevřete výsledkový přehled ČMKU za stejný den. Číslo v katalogu vám usnadní hledání ve výsledcích."
+  ],
+  "sources": [
+    {
+      "label": "Prague Expo Dog · přenosy a katalogy",
+      "url": "https://www.praguexpodog.cz/"
+    },
+    {
+      "label": "Pořadatel · sobotní přenos na YouTube",
+      "url": "https://www.youtube.com/watch?v=F-A72bnd9XY"
+    },
+    {
+      "label": "Pořadatel · nedělní přenos na YouTube",
+      "url": "https://youtube.com/live/K1JWU5vOJgE"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Videotéka kynologie",
+  "breed": "all",
+  "symbol": "Video"
+},
+{
+  "topic": "video",
+  "id": "CV-VIDEO-CT-AGILITY-2026",
+  "title": "Agility na obrazovce. Krátký sestřih a celé soutěžní dny",
+  "summary": "ČT nabízí ohlédnutí za pražským mistrovstvím ČR 2026 i dva dlouhé přenosy. Pro první seznámení je k dispozici také video ČT edu.",
+  "body": [
+    "V iVysílání České televize najdete patnáctiminutové ohlédnutí za mistrovstvím ČR v agility v Praze 2026 a také samostatné přenosy z obou soutěžních dnů. Sestřih je vhodný na první orientaci, v delších záznamech můžete sledovat, jak se týmy vyrovnávají se stejnou tratí.",
+    "Pro diváky, kteří agility ještě neznají, má ČT edu krátký úvod do disciplíny. Při sledování mistrovství pak zkuste vedle samotných překážek pozorovat i pohyb psovoda a okamžik, kdy dává psovi pokyn ke změně směru."
+  ],
+  "sources": [
+    {
+      "label": "ČT iVysílání · MČR Praha 2026",
+      "url": "https://www.ceskatelevize.cz/porady/17190560539-agility/226471291188001/"
+    },
+    {
+      "label": "ČT edu · úvod do agility",
+      "url": "https://edu.ceskatelevize.cz/video/15933-agility-sport-pro-cloveka-a-psa"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Videotéka kynologie",
+  "breed": "all",
+  "symbol": "Video"
+},
+{
+  "topic": "ads",
+  "id": "CV-ADS-MSKS-FIGURANTI-20270306",
+  "title": "Klubová nabídka. Školení a přezkoušení figurantů v Otrokovicích",
+  "summary": "MSKS a Kynologický klub Otrokovice zvou klubové figuranty a figuranty 1. třídy na sobotu 6. března 2027.",
+  "expiresAt": "2027-03-06",
+  "body": [
+    "Moravskoslezský kynologický svaz pořádá akci společně s Kynologickým klubem Otrokovice. Pořadatel uvádí Davida Polzera jako lektora a Radka Mráčka jako figuranta.",
+    "Program je určen pro klubové figuranty a figuranty 1. třídy. Přihláška a kontakt pro dotazy jsou na stránce pořadatele. Před registrací si u něj ověřte podmínky účasti a rozsah přezkoušení pro svou kategorii."
+  ],
+  "sources": [
+    {
+      "label": "MSKS · pozvánka a online přihláška",
+      "url": "https://www.msks.cz/26285n-skoleni-a-prezkouseni-klubovych-figurantu-a-figurantu-1.-tridy"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Inzerce",
+  "breed": "all",
+  "symbol": "Klubové akce"
+},
+{
+  "topic": "ads",
+  "id": "CV-ADS-MSKS-KLADECI-20270313",
+  "title": "Klubová nabídka. Školení kladečů ve Zbraslavi u Brna",
+  "summary": "Školení pro zázemí stopařských zkoušek se koná 13. března 2027. Přihlášku zveřejnil Moravskoslezský kynologický svaz.",
+  "expiresAt": "2027-03-13",
+  "body": [
+    "MSKS zve na školení kladečů do konferenčního sálu svého areálu ve Zbraslavi u Brna. Sobotním školením provede Miroslava Marcišinová.",
+    "Na stránce pořadatele je online přihláška, odkaz do kalendáře akcí a související směrnice MSKS ke kladečům stop. Podrobnosti si ověřte přímo v pozvánce před přihlášením."
+  ],
+  "sources": [
+    {
+      "label": "MSKS · pozvánka a online přihláška",
+      "url": "https://www.msks.cz/26284n-skoleni-kladecu-13.-brezna-2027"
+    }
+  ],
+  "publishedAt": "2026-12-09",
+  "checkedAt": "2026-12-09",
+  "category": "Inzerce",
+  "breed": "all",
+  "symbol": "Klubové akce"
+}
 ];
