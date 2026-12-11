@@ -1,5 +1,17 @@
 window.CANISVERSE_ARTICLES = [
 {
+  "id": "CV-JUDGE-INTELLIGENCE-UKAZKA-20261211",
+  "title": "Jeden pes, jeden rozhodčí, dvě známky. Co ukážou výsledky celého kruhu?",
+  "category": "Judge Intelligence",
+  "topic": "results",
+  "breed": "dachshund",
+  "publishedAt": "2026-12-11",
+  "summary": "Cool Willy dostal od stejného rozhodčího v Holýšově velmi dobrou a na brněnské Vánočce výbornou. Ukázka modulu Judge Intelligence vysvětluje, co k výsledku jednoho psa dodají známky ze srovnatelných kruhů.",
+  "image": "assets/judge-intelligence/holysov-a-vanocka.png",
+  "imageAlt": "Podíl výborných v Holýšově a na brněnské Vánočce",
+  "url": "judge-intelligence.html"
+},
+{
   "id": "CV-PRISNOST-MUSI-BEJT-20261128",
   "title": "„Přísnost musí bejt... aneb jak nám rozhodčí Svoboda připomněl dobrého vojáka Švejka.“",
   "category": "Judge Intelligence",
