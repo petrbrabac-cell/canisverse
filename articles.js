@@ -1,5 +1,16 @@
 window.CANISVERSE_ARTICLES = [
 {
+  "id": "CV-PODEKOVANI-VOJTECHU-SVOBODOVI-20261211",
+  "title": "Když rozhodčí udělá krok zpět. Poděkování Vojtěchu Svobodovi",
+  "category": "Výstavy a kalendář",
+  "topic": "shows",
+  "breed": "dachshund",
+  "symbol": "Vánočka · Brno",
+  "publishedAt": "2026-12-11",
+  "summary": "Na brněnské Vánočce dal rozhodčí Vojtěch Svoboda mladému jezevčíkovi Eddiemu chvíli na uklidnění. Nenápadné gesto, které si zaslouží poděkování.",
+  "url": "podekovani-vojtechu-svobodovi.html"
+},
+{
   "id": "CV-JUDGE-INTELLIGENCE-UKAZKA-20261211",
   "title": "Jeden pes, jeden rozhodčí, dvě známky. Co ukážou výsledky celého kruhu?",
   "category": "Judge Intelligence",
