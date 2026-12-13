@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-13",
   "coverage": "KCHJ a WUT 2027, WDS 2027 a všech 61 položek aktuálního seznamu OnlineDogShows (kontrola 14. 11. 2026). Vícedenní balíčky nejsou automaticky rozděleny na jednotlivé výstavy. U 16 položek nebyl obsah propozic načten; přímý odkaz ze seznamu je zachován. Nejde o úplný evropský kalendář. Doplněno Slovensko: NITRADOG Christmas Cup 2026 a všech 8 výstavních bloků kalendáře SKJ 2027. U roku 2027 jsou ověřeny zveřejněné termíny; propozice, uzávěrky a rozhodčí se ověřují samostatně. Doplněno Polsko: 45 zveřejněných výstavních položek na rok 2027 podle kalendáře ZKwP a pořadatelů. Doplněno Maďarsko: 33 termínů CACIB a jeden klubový program na rok 2027 podle FCI a MEOESZ. Doplněno Česko: Vánočka a tři prosincové výstavy TrioCACIB Praha 2026 podle ČMKU. Doplněny zveřejněné kynologické akce OMS v Česku na rok 2027. Termíny bez pevného data a rozporné položky čekají na upřesnění. Doplněny další české výstavy ČMKU na roky 2026–2027 podle dodaných seznamů. Záznamy převzaté ze seznamu jsou označeny jako neověřené v detailu pořadatele; zachovány původní odkazy a rozsahy vícedenních akcí.",
   "events": [
+    {
+      "id": "cmku-28375",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "city": "TOP Hotel Praha",
+      "title": "Šampion šampionů 2027",
+      "type": "show",
+      "country": "CZ",
+      "breed": "Všechna plemena dle propozic a přiznaného titulu",
+      "status": "verified",
+      "source": "https://vystavy.cmku.cz/cz/vystavy/detail-vystavy/28375",
+      "checked": "2026-12-13",
+      "deadline": "2027-01-12",
+      "judge": "Nikola Smolic (FCI IV – jezevčíci)",
+      "notes": "Poplatek 900 Kč za psa. Přihláška přes DogOffice a úhrada do 12. 1. Přejímka 11.30–12.00, posuzování od 12.30.",
+      "propositions": "https://vystavy.cmku.cz/data/propozice/28375.pdf",
+      "sourceShowId": "28375"
+    },
     {
       "id": "ods-5767",
       "start": "2026-11-14",

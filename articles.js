@@ -1,5 +1,17 @@
 window.CANISVERSE_ARTICLES = [
 {
+  "id": "CV-SAMPION-SAMPIONU-2027",
+  "title": "Šampion šampionů 2027: přihlášky do 12. ledna, jezevčíky posoudí Nikola Smolic",
+  "category": "Výstavy a kalendář",
+  "topic": "shows",
+  "breed": "all",
+  "symbol": "23. 1. 2027 · Praha",
+  "publishedAt": "2026-12-13",
+  "checkedAt": "2026-12-13",
+  "summary": "V sobotu 23. ledna 2027 se v TOP Hotelu Praha sejdou psi a feny s uznanými šampionáty. Dopoledne patří finále Junior handlingu a soutěži Pes roku 2026.",
+  "url": "sampion-sampionu-2027.html"
+},
+{
   "id": "CV-PODEKOVANI-VOJTECHU-SVOBODOVI-20261211",
   "title": "Když rozhodčí udělá krok zpět. Poděkování Vojtěchu Svobodovi",
   "category": "Výstavy a kalendář",
