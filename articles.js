@@ -1,5 +1,27 @@
 window.CANISVERSE_ARTICLES = [
 {
+  "id": "CV-ADS-CRUFTS-SPOLUCESTA-2027",
+  "title": "Crufts 2027: hledáme spolucestující do Birminghamu",
+  "category": "Inzerce",
+  "topic": "ads",
+  "breed": "all",
+  "symbol": "Spolujízda · Crufts",
+  "publishedAt": "2026-12-19",
+  "expiresAt": "2027-03-04",
+  "summary": "Vyrážíme z Česka na Crufts 2027 s kvalifikovaným jezevčíkem Cool Willy Red Castle Bohemia. Hledáme jednoho či více spolucestujících, ideálně také vystavovatele se psem.",
+  "body": [
+    "Crufts se koná 4.–7. března 2027 v NEC Birmingham. Jezevčíci jsou na programu v sobotu 6. března. Rádi bychom našli parťáka nebo parťáky na společnou cestu z Česka do Anglie a zpět.",
+    "Jsme dva dospělí a jeden malý pes. Způsob dopravy, trasu, termín odjezdu a rozdělení nákladů domluvíme společně; jsme otevřeni spolujízdě autem či mikrobusem i variantě s trajektem. Prioritou je pohodlí a bezpečí všech psů.",
+    "Máte zájem nebo už cestu plánujete a máte volné místo? Napište na redakce@canisverse.com s předmětem „Crufts 2027 – spolucesta“. Uveďte počet osob a psů, odkud vyrážíte a jakou dopravu preferujete."
+  ],
+  "sources": [
+    {
+      "label": "Kontakt pro zájemce – redakce CANISVERSE",
+      "url": "mailto:redakce@canisverse.com?subject=Crufts%202027%20-%20spolucesta"
+    }
+  ]
+},
+{
   "id": "CV-SAMPION-SAMPIONU-2027",
   "title": "Šampion šampionů 2027: přihlášky do 12. ledna, jezevčíky posoudí Nikola Smolic",
   "category": "Výstavy a kalendář",
