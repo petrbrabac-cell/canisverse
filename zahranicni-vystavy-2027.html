@@ -53,6 +53,7 @@ th,td{padding:9px 12px;vertical-align:top;border-bottom:1px solid var(--line)}th
 <div class="filters" id="filters" hidden>
 <label>Země<select id="country"><option value="primary">Pět hlavních zemí</option><option value="all">Všechny země</option><option value="PL">Polsko</option><option value="DE">Německo</option><option value="AT">Rakousko</option><option value="SK">Slovensko</option><option value="HU">Maďarsko</option><option value="IT">Itálie</option><option value="FR">Francie</option><option value="ES">Španělsko</option><option value="PT">Portugalsko</option><option value="TR">Turecko</option><option value="BG">Bulharsko</option><option value="RO">Rumunsko</option></select></label>
 <label>Rok<select id="year"><option>2027</option><option>2026</option><option>2025</option></select></label>
+<label>Období<select id="period"><option value="upcoming" selected>Nadcházející a probíhající</option><option value="archive">Archiv (proběhlé akce)</option><option value="all">Všechny akce</option></select></label>
 <label>Hledat<input id="query" type="search" placeholder="Např. Lubin, CACIB nebo jezevčíci"></label>
 </div>
 <p id="count" class="meta" role="status"></p>
@@ -1090,8 +1091,9 @@ th,td{padding:9px 12px;vertical-align:top;border-bottom:1px solid var(--line)}th
   const byId = id => document.getElementById(id);
   const { main, labels, sources } = JSON.parse(byId('calendar-source').textContent);
   const events = JSON.parse(byId('calendar-data').textContent);
-  const fields = ['country', 'year', 'query'].map(byId);
-  const [country, year, query] = fields;
+  const fields = ['country', 'year', 'query', 'period'].map(byId);
+  const [country, year, query, period] = fields;
+  const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   const requestedCountry = new URLSearchParams(window.location.search).get('zeme');
   if (Object.hasOwn(labels, requestedCountry)) country.value = requestedCountry;
   const format = new Intl.DateTimeFormat('cs-CZ', { timeZone: 'UTC' });
@@ -1100,7 +1102,8 @@ th,td{padding:9px 12px;vertical-align:top;border-bottom:1px solid var(--line)}th
 
   function render() {
     const search = normalize(query.value.trim());
-    const found = events.filter(([code, start, , city, kind, , note]) =>
+    const found = events.filter(([code, start, end, city, kind, , note]) =>
+      (period.value === 'all' || (period.value === 'archive' ? (end || start) < today() : (end || start) >= today())) &&
       start.startsWith(year.value) &&
       (country.value === 'all' || (country.value === 'primary' ? main.includes(code) : country.value === code)) &&
       normalize([city, labels[code], kind, note].join(' ')).includes(search));
